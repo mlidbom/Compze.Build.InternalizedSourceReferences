@@ -54,7 +54,6 @@ holds the state it was handed over in.
   moves it under a verified release once ISR has one.
 - **Do small things yourself,** such as a fix of a few lines, when a haigent would cost more. Investigations go to
   subagents, so that their conclusions enter your context and their file dumps don't.
-- **Archiving:** a pow Magnus began, or whose haigent he wrote to, is archived only on his word.
 
 ## Releases
 
