@@ -1,0 +1,1 @@
+- [Handover from compze-owner-rep](project_handover_from_compze_owner_rep.md) — 2026-12-19: what came with ISR, its dormant state and broken test build, and what was left open

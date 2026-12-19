@@ -11,3 +11,8 @@
 
 # Shell scripts stay LF, or bash chokes on the CR: pinned whatever the line above says.
 *.sh text eol=lf
+
+# The indexes of the memories, the one its aigents share and each raigent's: each line stands alone
+# (C:/Dev/Cloyt/dev_docs/raigents.md, "The memory of the fproj").
+/.aigents/memory/MEMORY.md merge=union
+/.aigents/raigents/*/memory/MEMORY.md merge=union
