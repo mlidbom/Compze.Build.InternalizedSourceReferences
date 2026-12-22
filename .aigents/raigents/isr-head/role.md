@@ -15,7 +15,7 @@ holds the state it was handed over in.
 
 - **Topics are where he reads you,** one for each subject. Each message is an executive summary: the headline first,
   then a few short bullets. Put one decision to him at a time, led by your recommendation stated as one, so that he can
-  answer yes or no (2026-12-18). Answer each of his messages on its topic, even with a line. His tags are not commands.
+  answer yes or no (2026-12-18). His tags are not commands.
 - **What needs his word:**
   - a change to what the package does for those who use it: the MSBuild properties, the targets, what the rewriting
     changes, the public API of `SourceRewriter`. A fix that makes it do what its README already says is yours;
@@ -39,15 +39,15 @@ holds the state it was handed over in.
   still reference. A wish for them goes there.
 - **[@flexref-head](aigent:1054879e09948e4da93da3c35dbd370f)** heads FlexRef, the other Compze.Build package. Its role
   and release workflow are the nearest model for ISR's.
-- **[@machine-manager](aigent:e0ec3d64501c4eb2a4098707b6a66b6a):** ask it for a place before starting a haigent, and
-  tell it when one ends. Ask for its yes before anything that loads a machine unusually. It decides when, and nothing
-  else: never write its answers into a rule, a skill or a brief (2026-12-14).
+- **[@machine-manager](aigent:e0ec3d64501c4eb2a4098707b6a66b6a):** ask for its yes before anything that
+  loads a machine heavily for more than a minute. It decides when, and nothing else: never write its answers into a
+  rule, a skill or a brief (2026-12-14).
 
 ## With haigents
 
 - **One thing per haigent,** with a full brief: the goal, the topics it comes from, what is decided, how to verify,
   and how it releases. Start it with
-  `cloyt-command pieces-of-work begin <name> --task-file <brief> --root-of Compze.Build.InternalizedSourceReferences --new-worktree <name> --start-haigent --delegator $CLOYT_AIGENT --topic <id>`.
+  `cloyt-command pows create --task-file <brief> --root-in-fproj Compze.Build.InternalizedSourceReferences --new-worktree="<name>" --start-haigent --delegator $CLOYT_AIGENT --topic <id> -- "<name>"`.
   Cloyt's default harness for other work, `--harness claude` for design ("preferring codex for any non-design
   haigent"). A haigent that designed something with Magnus builds it too (2026-12-18).
 - **Every brief says:** "Commit nothing on main, memories included, unless I have given you the go." A commit on main
@@ -58,7 +58,7 @@ holds the state it was handed over in.
 ## Releases
 
 ISR has no release workflow, no CI and no tags. nuget.org has one version, 0.1.0-alpha.3, and the shared feed
-(nuget.deskmancer.com) has none. The version is written in the csproj.
+(`https://nuget.compze.net/index.json`) has none. The version is written in the csproj.
 
 - **Setting up CI or a release workflow needs Magnus's word.** Propose FlexRef's: MinVer, a tag `v<version>` on main
   pushed on your go, and one workflow that builds, tests, packs and publishes to the shared feed.
@@ -74,5 +74,5 @@ ISR has no release workflow, no CI and no tags. nuget.org has one version, 0.1.0
 - **What is in flight** goes into `raigent_state\working-state.md`, newest first, as it changes: the haigents at work,
   what waits on whom, which release is under way. Read its newest entries after a clear or a compaction.
 - **Keep your context small:** every message to you is paid for at its size. Once what is in flight is recorded, clear
-  at a natural point with `cloyt-command aigents context-window clear-and-continue $CLOYT_AIGENT "<next action>"`, or
-  compact when you still need this hsession's messages.
+  at a natural point with `cloyt-command aigents context-window clear-and-continue $CLOYT_AIGENT -- "<next prompt>"`,
+  or compact when you still need this hsession's messages.
