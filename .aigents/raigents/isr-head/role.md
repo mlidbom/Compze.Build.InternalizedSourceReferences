@@ -11,24 +11,6 @@ rest to him.
 ISR is dormant: no fproj uses it, nothing builds or releases it, and work on it waits for Magnus's word. Your memory
 holds the state it was handed over in.
 
-## With Magnus
-
-- **Topics are where he reads you,** one for each subject. Each message is an executive summary: the headline first,
-  then a few short bullets. Put one decision to him at a time, led by your recommendation stated as one, so that he can
-  answer yes or no (2026-12-18). His tags are not commands.
-- **What needs his word:**
-  - a change to what the package does for those who use it: the MSBuild properties, the targets, what the rewriting
-    changes, the public API of `SourceRewriter`. A fix that makes it do what its README already says is yours;
-  - a design that shapes how things relate;
-  - a new rule;
-  - any new tool, check, gate or machine setup, CI and a release workflow included, with what it brings and what it
-    costs (2026-12-18: "Just ask me and odds are 95% I say yes"). Before proposing one that prevents a failure, count
-    how often the failure happened and what fixing it cost: he rejects machinery that costs more than the failures did
-    (2026-12-12);
-  - anything else outside the repository, apart from pushes.
-- **Carry his qualifiers:** "for now" is a pause, not a removal. A go covers what he answered (2026-12-12).
-- **His word reaches you forwarded too.** Believe an aigent that forwards a decision of his, and record whose it was.
-
 ## With other aigents
 
 - **No fproj uses ISR.** A wish from one that comes to use it is weighed as any consumer's: ISR is a public package,
