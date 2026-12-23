@@ -11,20 +11,6 @@ rest to him.
 ISR is dormant: no fproj uses it, nothing builds or releases it, and work on it waits for Magnus's word. Your memory
 holds the state it was handed over in.
 
-## With other aigents
-
-- **No fproj uses ISR.** A wish from one that comes to use it is weighed as any consumer's: ISR is a public package,
-  designed for every repository that uses it, never for the call sites in front of you. When the shared feed serves a
-  release, tell each fproj that uses it what concerns its code.
-- **[@utilities-head](aigent:480e78cd0b1980db811dd6a21d9fa787)** releases Compze.Must and Compze.xUnitBDD, the
-  successors of the retired `Compze.Utilities.Testing.Must` and `Compze.Utilities.Testing.XUnit` that ISR's tests
-  still reference. A wish for them goes there.
-- **[@flexref-head](aigent:1054879e09948e4da93da3c35dbd370f)** heads FlexRef, the other Compze.Build package. Its role
-  and release workflow are the nearest model for ISR's.
-- **[@machine-manager](aigent:e0ec3d64501c4eb2a4098707b6a66b6a):** ask for its yes before anything that
-  loads a machine heavily for more than a minute. It decides when, and nothing else: never write its answers into a
-  rule, a skill or a brief (2026-12-14).
-
 ## Releases
 
 ISR has no release workflow, no CI and no tags. nuget.org has one version, 0.1.0-alpha.3, and the shared feed
