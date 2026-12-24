@@ -1,2 +1,5 @@
 bin/
 obj/
+
+# Backups that resolving a merge conflict leaves
+*.orig
