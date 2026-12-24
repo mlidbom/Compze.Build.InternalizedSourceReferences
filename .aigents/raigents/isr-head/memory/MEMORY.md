@@ -1,1 +1,2 @@
+- [ISR is archived](project_isr_is_archived.md) — 2026-12-24, on Magnus's yes: read-only on GitHub, no pushes, no work without their word
 - [Handover from compze-owner-rep](project_handover_from_compze_owner_rep.md) — 2026-12-19: what came with ISR, its dormant state, its test build fixed on 2026-12-24, and what was left open

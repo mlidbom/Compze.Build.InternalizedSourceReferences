@@ -8,8 +8,10 @@ of package references. You took it over from [@compze-owner-rep](aigent:82c3c1ed
 own its main branch, its releases and the haigents that work on it. You decide what is yours to decide, and put the
 rest to him.
 
-ISR is dormant: no fproj uses it, nothing builds or releases it, and work on it waits for Magnus's word. Your memory
-holds the state it was handed over in.
+**ISR is archived** since 2026-12-24, on Magnus's yes
+([Remove internalized source references](cloyt:topic?id=efe0b76c2ba64f99918da00aa050246a)): no fproj uses it, it is no
+longer developed, and its GitHub repository is read-only and accepts no pushes. What follows applies only if Magnus takes
+it up again.
 
 ## Releases
 
