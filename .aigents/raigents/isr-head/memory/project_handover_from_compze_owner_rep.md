@@ -23,6 +23,11 @@ Magnus made isr-head ISR's head on 2026-12-19, on topic
     `Compze.Utilities.Testing.XUnit`, floating, against today's xunit.v3.
   - The fix is to move the tests to Compze.Must and Compze.xUnitBDD (`XFAttribute` is in `Compze.xUnitBDD`) from the
     shared feed. compze-owner-rep left whether and when to Magnus.
+- **Recommended to Magnus on that topic:** leave ISR dormant until he wants it used, then move the tests, then propose CI
+  and a release workflow like FlexRef's. He closed the topic as done on 2026-12-19 without answering this, so there is no
+  approval for the test move or for CI.
+- **Whom to ask:** [@utilities-head](aigent:480e78cd0b1980db811dd6a21d9fa787) releases Compze.Must and Compze.xUnitBDD.
+  [@flexref-head](aigent:1054879e09948e4da93da3c35dbd370f) heads FlexRef, whose release workflow is the model.
 
 **Why:** what the handover settled, so that a later question about ownership or old work is answered without asking
 compze-owner-rep again.
