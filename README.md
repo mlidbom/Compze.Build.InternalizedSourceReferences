@@ -1,5 +1,10 @@
 # Compze.Build.InternalizedSourceReferences
 
+> [!IMPORTANT]
+> **This package is no longer developed, and this repository is archived** since December 24, 2026. Its one published
+> version, [0.1.0-alpha.3](https://www.nuget.org/packages/Compze.Build.InternalizedSourceReferences/0.1.0-alpha.3),
+> stays on nuget.org.
+
 An MSBuild task that enables circular dependencies between .NET library projects. The library using thing task gets a local "internalized" copy of the other library's code (or any number of other libraries' code).
 
 ### Key Constraints and gotchas
