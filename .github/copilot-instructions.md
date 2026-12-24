@@ -24,10 +24,10 @@ Distributed as a NuGet package containing an MSBuild task. Supports multiple sou
 
 ## Tech Stack
 
-- **Language**: C# (.NET 9+)
+- **Language**: C# (.NET 10 for the library, .NET 11 for the tests)
 - **Testing**: xUnit v3 with BDD-style nested classes
-- **Assertions**: `Compze.Utilities.Testing.Must` — fluent assertions with unified diff output
-- **Test attributes**: `[XF]` from `Compze.Utilities.Testing.XUnit` — exclusive fact that only runs in the declaring class, not inherited subclasses
+- **Assertions**: `Compze.Must` — fluent assertions with unified diff output
+- **Test attributes**: `[XF]` from `Compze.xUnitBDD` — exclusive fact that only runs in the declaring class, not inherited subclasses
 
 ## Project Structure
 

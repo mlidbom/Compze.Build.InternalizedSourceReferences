@@ -1,4 +1,4 @@
-using Compze.Utilities.Testing.Must;
+using Compze.Must;
 using Xunit;
 using static Compze.InternalizedSourceReferences.SourceRewriter;
 

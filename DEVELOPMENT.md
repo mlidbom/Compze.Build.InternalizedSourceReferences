@@ -88,7 +88,7 @@ The package outputs to the `nupkgs/` folder at the consuming repo root, configur
 
 ## Tech Stack
 
-- .NET 9+
+- .NET 10 for the library, .NET 11 for the tests
 - xUnit v3
-- [Compze.Utilities.Testing.Must](https://www.nuget.org/packages/Compze.Utilities.Testing.Must) — fluent assertions with unified diff output
-- [Compze.Utilities.Testing.XUnit](https://www.nuget.org/packages/Compze.Utilities.Testing.XUnit) — `[XF]` attribute for BDD-style nested test classes
+- [Compze.Must](https://www.nuget.org/packages/Compze.Must) — fluent assertions with unified diff output
+- [Compze.xUnitBDD](https://www.nuget.org/packages/Compze.xUnitBDD) — `[XF]` attribute for BDD-style nested test classes
