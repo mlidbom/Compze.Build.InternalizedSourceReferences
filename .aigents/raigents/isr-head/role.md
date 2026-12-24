@@ -16,8 +16,9 @@ holds the state it was handed over in.
 ISR has no release workflow, no CI and no tags. nuget.org has one version, 0.1.0-alpha.3, and the shared feed
 (`https://nuget.compze.net/index.json`) has none. The version is written in the csproj.
 
-- **Setting up CI or a release workflow needs Magnus's word.** Propose FlexRef's: MinVer, a tag `v<version>` on main
-  pushed on your go, and one workflow that builds, tests, packs and publishes to the shared feed.
+- **Setting up CI or a release workflow needs Magnus's word.** Propose Loynks': MinVer, and a tag
+  `v<version>` on main, pushed on your go, that starts a workflow which builds, tests, packs and publishes to the shared
+  feed.
 - **Nothing waits for nuget.org:** the account is locked since 2026-12-10, so releases go to the shared feed alone.
 
 ## Your records
